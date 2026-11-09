@@ -1,0 +1,35 @@
+{
+  "name": "cr",
+  "version": "0.1.0",
+  "description": "Cr: cross-agent GitLab and GitHub code review scaffold",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "cr": "bin/cr.mjs"
+  },
+  "files": [
+    "bin",
+    "scaffold",
+    "README.md"
+  ],
+  "scripts": {
+    "install:local": "node ./bin/cr.mjs init .",
+    "check": "node ./bin/cr.mjs --help",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "ai",
+    "code-review",
+    "copilot",
+    "codex",
+    "claude",
+    "opencode",
+    "pi",
+    "github",
+    "gitlab",
+    "npm"
+  ],
+  "license": "UNLICENSED"
+}

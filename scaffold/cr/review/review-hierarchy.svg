@@ -1,0 +1,68 @@
+<svg width="1000" height="620" viewBox="0 0 1000 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI 代码评审四层递进">
+  <defs>
+    <marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M1 2 L9 5 L1 8" stroke="#2D4B7A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </marker>
+    <marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M1 2 L9 5 L1 8" stroke="#C96A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+      .t-title { font-size: 28px; font-weight: 700; fill: #16202D; }
+      .t-sub { font-size: 16px; fill: #5B6778; }
+      .t-row { font-size: 11px; font-weight: 600; fill: #8A9BB8; letter-spacing: 0.1em; }
+      .t-leg { font-size: 13px; fill: #3B4B5E; }
+      .t-chip { font-size: 11px; font-weight: 700; fill: #9B4012; }
+      .t-no { font-size: 20px; font-weight: 700; fill: #9B4012; }
+      .t-main { font-size: 24px; font-weight: 700; fill: #16202D; }
+      .t-desc { font-size: 15px; fill: #5B6778; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="620" fill="#F5F7FA"/>
+
+  <text x="60" y="58" class="t-title">AI 代码评审四层递进</text>
+  <text x="60" y="86" class="t-sub">先判断上层是否成立，再继续下钻到更细粒度的实现问题</text>
+
+  <rect x="650" y="39" width="12" height="12" rx="2" fill="#E8EFF9" stroke="#2D4B7A" stroke-width="1.5"/>
+  <text x="670" y="50" class="t-leg">评审判断层级</text>
+  <line x1="810" y1="45" x2="838" y2="45" stroke="#C96A1A" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#ac)"/>
+  <text x="848" y="50" class="t-leg">继续下钻</text>
+
+  <text x="60" y="124" class="t-row">REVIEW DECISION FLOW</text>
+
+  <rect x="150" y="148" width="700" height="92" rx="12" fill="#E8EFF9" stroke="#2D4B7A" stroke-width="2"/>
+  <rect x="170" y="164" width="46" height="17" rx="8" fill="#FFE0BF"/>
+  <text x="193" y="176" text-anchor="middle" class="t-chip">LAYER</text>
+  <text x="238" y="183" class="t-no">1</text>
+  <text x="278" y="183" class="t-main">业务与规格契合度</text>
+  <text x="278" y="212" class="t-desc">先确认改动是不是在做对的事情，目标、约束和验收口径是否成立</text>
+
+  <path d="M500,240 V264" stroke="#C96A1A" stroke-width="2" stroke-dasharray="6,6" marker-end="url(#ac)"/>
+
+  <rect x="190" y="268" width="620" height="92" rx="12" fill="#E8EFF9" stroke="#2D4B7A" stroke-width="2"/>
+  <rect x="210" y="284" width="46" height="17" rx="8" fill="#FFE0BF"/>
+  <text x="233" y="296" text-anchor="middle" class="t-chip">LAYER</text>
+  <text x="278" y="303" class="t-no">2</text>
+  <text x="318" y="303" class="t-main">架构方向</text>
+  <text x="318" y="332" class="t-desc">再判断技术方向、职责边界、依赖关系和扩展路径是否正确</text>
+
+  <path d="M500,360 V384" stroke="#C96A1A" stroke-width="2" stroke-dasharray="6,6" marker-end="url(#ac)"/>
+
+  <rect x="220" y="388" width="560" height="92" rx="12" fill="#E8EFF9" stroke="#2D4B7A" stroke-width="2"/>
+  <rect x="250" y="404" width="46" height="17" rx="8" fill="#FFE0BF"/>
+  <text x="273" y="416" text-anchor="middle" class="t-chip">LAYER</text>
+  <text x="318" y="423" class="t-no">3</text>
+  <text x="358" y="423" class="t-main">实现形态</text>
+  <text x="358" y="450" class="t-desc">然后看方案是否贴合当前代码库</text>
+  <text x="358" y="468" class="t-desc">接口、流程与组织方式是否自然</text>
+
+  <path d="M500,480 V504" stroke="#C96A1A" stroke-width="2" stroke-dasharray="6,6" marker-end="url(#ac)"/>
+
+  <rect x="230" y="508" width="540" height="92" rx="12" fill="#E8EFF9" stroke="#2D4B7A" stroke-width="2"/>
+  <rect x="250" y="524" width="46" height="17" rx="8" fill="#FFE0BF"/>
+  <text x="273" y="536" text-anchor="middle" class="t-chip">LAYER</text>
+  <text x="318" y="543" class="t-no">4</text>
+  <text x="358" y="543" class="t-main">代码质量细节</text>
+  <text x="358" y="572" class="t-desc">关注正确性、鲁棒性和维护成本</text>
+</svg>
